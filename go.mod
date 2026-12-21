@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/mod v0.44.0
-	golang.org/x/tools v0.53.0
+	golang.org/x/tools v0.54.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
